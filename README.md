@@ -1,2 +1,0 @@
-# fibi-vika
-public 
